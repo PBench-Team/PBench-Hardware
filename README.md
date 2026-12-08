@@ -6,6 +6,7 @@ Official CAD assemblies and 3D-printable scene fixture models for **PrototypeBen
 - **Simulation Code:** https://github.com/PBench-Team/PBench-VLA-Sim
 - **VLM Evaluation Code:** https://github.com/PBench-Team/PBench-VLM
 - **Datasets:** [PBench-Real](https://huggingface.co/datasets/PBench/PBench-Real) · [PBench-Sim](https://huggingface.co/datasets/PBench/PBench-Sim) · [PBench-VLM](https://huggingface.co/datasets/PBench/PBench-VLM)
+- **Online CAD (Onshape):** [Toaster](https://cad.onshape.com/documents/3b27bba4e4b0c9f9035ef63f/w/e3ed8bcd11cbaf7611b2078f/e/253ae44c1f5583d96854ff38) · [Microwave](https://cad.onshape.com/documents/533afdb8443cd14c3eea16b8/w/ba3d59a564434700c89393e0/e/a6be3bff896eae202dc82d3a) · [Tic-Tac-Toe](https://cad.onshape.com/documents/629f4443ccb577ceba1910a0/w/3a4c691ce8887f075dc5ada2/e/7d6846ebcb9601e0aeb50ab1)
 
 ---
 
@@ -50,9 +51,11 @@ Open `scene_switching_machine/总图1.SLDASM` in SolidWorks to inspect the full 
 
 ## 2. Modular 3D-Printable Task Scenes
 
-All scene fixtures are designed for standard FDM 3D printing (PLA/PETG) and register onto the modular scene tray via locating pins, while movable objects use recessed base magnets to stay in place during tray transport.
+All scene fixtures are designed for standard FDM 3D printing (PLA/PETG) and register onto the modular scene tray via locating pins, while movable objects use recessed base magnets to stay in place during tray transport. Interactive browser-viewable CAD assemblies are also hosted on **Onshape** so users can inspect mates, modify tolerances, or export custom mesh formats directly.
 
 ### Toaster Assembly (`scenes/toaster/`, 15 STEP files)
+
+- **Onshape CAD:** [Open Toaster Assembly in Onshape](https://cad.onshape.com/documents/3b27bba4e4b0c9f9035ef63f/w/e3ed8bcd11cbaf7611b2078f/e/253ae44c1f5583d96854ff38)
 
 ![Toaster CAD Assembly](assets/toaster_cad.png)
 
@@ -63,13 +66,17 @@ All scene fixtures are designed for standard FDM 3D printing (PLA/PETG) and regi
 
 ### Microwave Assembly (`scenes/microwave/`, 9 STEP files + 1 3MF file)
 
+- **Onshape CAD:** [Open Microwave Assembly in Onshape](https://cad.onshape.com/documents/533afdb8443cd14c3eea16b8/w/ba3d59a564434700c89393e0/e/a6be3bff896eae202dc82d3a)
+
 ![Microwave CAD Assembly](assets/microwave_cad.png)
 
 - **Enclosure & door:** `greenmain_body.step`, `green_roof.step`, `black_back_panel.step`, `red_door.step`, `green_door_hinge_pin.step`
 - **Drawer & knob:** `orange_drawer.step`, `black_limit_block.step`, `black_knob_back_plate.step`, `yellow_one_piece_lever_knob.step`
 - **Food prop:** `yellow_tiramisu.3mf`
 
-### Grid Placement (`scenes/tic_tac_toe/`, 2 STEP files)
+### Grid Placement / Tic-Tac-Toe (`scenes/tic_tac_toe/`, 2 STEP files)
+
+- **Onshape CAD:** [Open Tic-Tac-Toe Assembly in Onshape](https://cad.onshape.com/documents/629f4443ccb577ceba1910a0/w/3a4c691ce8887f075dc5ada2/e/7d6846ebcb9601e0aeb50ab1)
 
 - **Board & pieces:** `grey_tic_tac_toe.step`, `black&white_cube.step`
 
