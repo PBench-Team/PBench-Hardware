@@ -5,7 +5,7 @@ Official CAD assemblies and 3D-printable scene fixture models for **PrototypeBen
 - **Project Page:** https://pbench-team.github.io/PrototypeBench/
 - **Simulation Code:** https://github.com/PBench-Team/PBench-VLA-Sim
 - **VLM Evaluation Code:** https://github.com/PBench-Team/PBench-VLM
-- **Datasets:** [PBench-Real](https://huggingface.co/datasets/PBench/PBench-Real) · [PBench-Sim](https://huggingface.co/datasets/PBench/PBench-Sim)
+- **Datasets:** [PBench-Real](https://huggingface.co/datasets/PBench/PBench-Real) · [PBench-Sim](https://huggingface.co/datasets/PBench/PBench-Sim) · [PBench-VLM](https://huggingface.co/datasets/PBench/PBench-VLM)
 
 ---
 
