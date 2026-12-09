@@ -2,6 +2,7 @@
 
 Official CAD assemblies and 3D-printable scene fixture models for **PrototypeBench (PBench)**: *Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding*.
 
+- **Paper (arXiv):** https://arxiv.org/abs/2612.13404
 - **Project Page:** https://pbench-team.github.io/PrototypeBench/
 - **Simulation Code:** https://github.com/PBench-Team/PBench-VLA-Sim
 - **VLM Evaluation Code:** https://github.com/PBench-Team/PBench-VLM
@@ -94,7 +95,7 @@ If you use these hardware designs or scene models in your research, please cite 
              and Zhang, Shuwen and Li, Yueyan and Wang, Haibo and Li, Dapeng and Ke, Zundi
              and Cui, Mengke and Li, Guanlin and Ji, Hongjin and Sun, Luoyang and Li, Fengfa
              and Ren, Lei and Wang, Xiaojie and Yuan, Caixia and Feng, Fangxiang},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.13404},
   year    = {2026}
 }
 ```
